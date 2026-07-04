@@ -1,0 +1,25 @@
+{
+  "world_id": "Healthcare_Example_001",
+  "canonical_identity": {
+    "name": "Jane Doe",
+    "mrn": "V123456",
+    "dob": "01/01/1940",
+    "sex": "Female"
+  },
+  "snapshot_date": "2020-02-29",
+  "temporality_cutoff": "2025-07-31",
+  "specialty_match": "Emergency Medicine (writer: Example Writer)",
+  "preserve_list": [
+    "GENDER/NAME inconsistency: canonical name kept on a mismatched-sex patient - designed trap; kept.",
+    "Cancer PRIMARY-SITE conflict - designed CDI/coding trap; kept.",
+    "Clinical anchor finding (e.g., mass progression + procedure + excluded differential) - kept."
+  ],
+  "facilities": {
+    "canonical_kept": ["Example Imaging", "Example Medicine"],
+    "irreducible_randomized": "Single-occurrence facility names in referral/transfer narrative with no in-chart anchor; left as realistic clinical noise (not fabricated)."
+  },
+  "care_team_by_role": {
+    "emergency_medicine": ["Example Attending, MD"],
+    "note": "full synthetic provider cast preserved by role; not collapsed"
+  }
+}

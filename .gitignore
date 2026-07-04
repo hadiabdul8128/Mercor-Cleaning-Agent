@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+.DS_Store
+*.tmp
+# never commit real patient world packages into the tool repo
+/packages/
+*_World_Package*/
+Healthcare_RD_*.zip
